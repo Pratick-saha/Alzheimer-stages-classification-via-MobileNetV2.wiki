@@ -3,7 +3,7 @@ so, I gather ideas on --
 * Blood Biomarker
 * MRI (Magnetic Resonance Imaging)
 * PET (positron Emission Tomography)
-# Blood Biomarker in **AD (Alzheimer Disease) **
+# Blood Biomarker in **AD (Alzheimer Disease)**
 ***
 Blood Biomarker is a measurable indicator in the body that indicates the disease state/level in our body. And the disease are likes (may responsible for AD) --
 1. Amyloid Beta (Aβ42 & Aβ40)
